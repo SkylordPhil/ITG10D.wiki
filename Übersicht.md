@@ -1,4 +1,3 @@
-# Übersicht:
 * Allgemeine Info
 * Spieler-Eigenschaften
 * Steuerung
