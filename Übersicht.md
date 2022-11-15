@@ -1,5 +1,5 @@
 * [Allgemeine Informationen](https://github.com/SkylordPhil/ITG10D/wiki/Allgemein)
-* [Spieler-Eigenschaften](https://github.com/SkylordPhil/ITG10D/wiki/Spieler-Eigenschaften)
+* [Spieler - Eigenschaften](https://github.com/SkylordPhil/ITG10D/wiki/Spieler-Eigenschaften)
 * [Steuerung](https://github.com/SkylordPhil/ITG10D/wiki/Steuerung)
 * [Level](https://github.com/SkylordPhil/ITG10D/wiki/Level-System)
 * [Fähigkeiten](https://github.com/SkylordPhil/ITG10D/wiki/F%C3%A4higkeiten)
