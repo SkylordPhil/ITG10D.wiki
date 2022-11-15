@@ -1,3 +1,4 @@
-### Exp-Orb:  10
+### Exp-Orb:  
+10
 
 ### Level-Funktion:
