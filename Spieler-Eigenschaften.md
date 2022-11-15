@@ -38,8 +38,8 @@
 Axt-Schwung
 
 ### Kampf-Loop:
-Linksclick wirft Axt
-Cooldown:
+Linksclick wirft Axt <br>
+Cooldown:<br>
 
-Rechtsclick   aktiviert Fähigkeit
-Cooldown: 30s
+Rechtsclick   aktiviert Fähigkeit <br>
+Cooldown: 30s <br>
