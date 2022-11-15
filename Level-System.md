@@ -1,4 +1,3 @@
-### Exp-Orb:  
-10
-
 ### Level-Funktion:
+
+Wert eines Exp-Orbs: 10
