@@ -4,5 +4,5 @@
 * [Level](https://github.com/SkylordPhil/ITG10D/wiki/Level-System)
 * [Fähigkeiten](https://github.com/SkylordPhil/ITG10D/wiki/F%C3%A4higkeiten)
 * [Upgrades](https://github.com/SkylordPhil/ITG10D/wiki/Upgrades)
-* [Gegner-Eigenschaften](https://github.com/SkylordPhil/ITG10D/wiki/Monster)
+* [Gegner - Eigenschaften](https://github.com/SkylordPhil/ITG10D/wiki/Monster)
 * [Bossgegner - Eigenschaften](https://github.com/SkylordPhil/ITG10D/wiki/Bossgegner)
