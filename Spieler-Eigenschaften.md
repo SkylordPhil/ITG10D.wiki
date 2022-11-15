@@ -8,12 +8,30 @@
 <td> Base-Damage: </td>
 <td> 10 </td>
 </tr>
-Rüstung: 0
-Crit-Chance: 0%
-Movement-Speed: 5  
-Brand-Chance: 0%
-Frost-Chance: 0%
-Ausweich-Chance: 0%
+<tr>
+<td> Rüstung: </td>
+<td> 0 </td>
+</tr>
+<tr>
+<td> Crit-Chance: </td>
+<td> 0% </td>
+</tr>
+<tr>
+<td> Movement-Speed: </td>
+<td> 5 </td>
+</tr>
+<tr>
+<td> Brand-Chance: </td>
+<td> 0% </td>
+</tr> 
+<tr>
+<td> Frost-Chance: </td>
+<td> 0% </td>
+</tr>
+<tr>
+<td> Ausweich-Chance: </td>
+<td> 0% </td>
+</tr>
 </table>
 
 ### Grundfähigkeit: 
