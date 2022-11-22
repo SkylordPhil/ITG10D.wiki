@@ -1,1 +1,4 @@
-Ideen: Fennris
+### Ideen: 
+* Fennris
+* Mitgardschlange (Jörmungandr)
+* Hel
