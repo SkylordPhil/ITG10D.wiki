@@ -35,11 +35,11 @@
 </table>
 
 ### Grundfähigkeit: 
-Axt-Schwung
+Axt-Wurf
 
 ### Kampf-Loop:
 Linksclick wirft Axt <br>
-Cooldown:<br>
+Cooldown: 0,25s<br>
 
 Rechtsclick   aktiviert Fähigkeit <br>
 Cooldown: 30s <br>
