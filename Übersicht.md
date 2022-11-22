@@ -6,3 +6,4 @@
 * [Upgrades](https://github.com/SkylordPhil/ITG10D/wiki/Upgrades)
 * [Gegner - Eigenschaften](https://github.com/SkylordPhil/ITG10D/wiki/Monster)
 * [Bossgegner - Eigenschaften](https://github.com/SkylordPhil/ITG10D/wiki/Bossgegner)
+* Spawn-Verhalten
