@@ -4,6 +4,7 @@
 * Geschwindigkeit (Laufen und Werfen)
 * Axtanzahl
 * Erfahrungs-"Magnet" (Raben)
+* Schaden
 
 ### Muspelheim (Feuer)
 * Feuerrunen
