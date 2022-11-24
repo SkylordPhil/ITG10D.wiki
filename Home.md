@@ -1,3 +1,4 @@
+<p>
 Welcome to the ITG10D wiki!
-<br>
+</p>
 [Home](https://github.com/SkylordPhil/ITG10D/wiki/%C3%9Cbersicht)
