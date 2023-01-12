@@ -2,7 +2,7 @@
 
 ### Basis
 * [Wurfgeschwindigkeit](https://github.com/SkylordPhil/ITG10D/wiki/Wurfmeister)
-* Axtanzahl
+* [Axtanzahl](https://github.com/SkylordPhil/ITG10D/wiki/Axtmann)
 * Erfahrungs-"Magnet" (Raben)
 * Schaden
 
