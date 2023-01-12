@@ -10,7 +10,7 @@
 * [Feuerrunen](https://github.com/SkylordPhil/ITG10D/wiki/Runen-von-Muspelheim)
 
 ### Nilfheim (Eis)
-* Eisrunen
+* [Eisrunen](https://github.com/SkylordPhil/ITG10D/wiki/Nilfheimer-Frost)
 
 ### Göttersegen
 * Thors Segen (Blitz)
