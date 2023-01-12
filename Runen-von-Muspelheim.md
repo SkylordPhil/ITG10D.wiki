@@ -6,6 +6,6 @@ Effekt: Erhöht Feuerschaden um 2, Fügt Monstern "Brennt"-Effekt zu
 ***
 
 ***
-Name: 
+Name: <br>
 Effekt: Axte haben eine 10% Chance beim Treffen eines Gegners eine Feuerfontäne zu erzeugen.
 ***
