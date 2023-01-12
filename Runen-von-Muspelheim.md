@@ -2,7 +2,7 @@ Thema: Feuerschaden
 
 ***
 Name: Sengende Runen <br>
-Effekt: Erhöht Feuerschaden um 2, Fügt Monstern "Feuer"-Effekt zu
+Effekt: Erhöht Feuerschaden um 2, Fügt Monstern ["Feuer"-Effekt](https://github.com/SkylordPhil/ITG10D/wiki/Effekte#feuer) zu
 ***
 
 ***
