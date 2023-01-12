@@ -3,7 +3,7 @@
 ### Basis
 * [Wurfgeschwindigkeit](https://github.com/SkylordPhil/ITG10D/wiki/Wurfmeister)
 * [Axtanzahl](https://github.com/SkylordPhil/ITG10D/wiki/Axtmann)
-* Erfahrungs-"Magnet" (Raben)
+* [XP-Sammler (Raben)](https://github.com/SkylordPhil/ITG10D/wiki/Odins-Raben)
 * Schaden
 
 ### Muspelheim (Feuer)
