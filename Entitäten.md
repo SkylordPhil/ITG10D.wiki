@@ -5,7 +5,7 @@ Linksammlung für alles was sich in der Welt unseres Spieles kreucht und fleucht
 * [Bossmonster](https://github.com/SkylordPhil/ITG10D/wiki/Bossmonster)
 
 ### Neutrale
-* **In Bearbeitung**
+* [Feuerfontäne ](Placeholder)
 
 ### Freunde
 * [Odins Raben](Placeholder)
