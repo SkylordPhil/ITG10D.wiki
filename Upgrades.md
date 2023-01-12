@@ -1,7 +1,7 @@
 ## Bäume
 
 ### Basis
-* Geschwindigkeit (Laufen und Werfen)
+* [Wurfgeschwindigkeit](https://github.com/SkylordPhil/ITG10D/wiki/Wurfmeister)
 * Axtanzahl
 * Erfahrungs-"Magnet" (Raben)
 * Schaden
