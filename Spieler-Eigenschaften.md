@@ -35,7 +35,7 @@
 </table>
 
 ### Grundfähigkeit: 
-Axt-Wurf
+Rundumschlag
 
 ### Kampf-Loop:
 Linksclick wirft Axt <br>
