@@ -9,7 +9,7 @@ Der Spieler startet mit dieser Fähigkeit.
 Entfernt den Cooldown für den Basisangriff für 15 Sekunden. <br>
 Freigeschalten mit dem Abschluss des [Wurfmeister](https://github.com/SkylordPhil/ITG10D/wiki/Wurfmeister)-Upgradebaums.
 
-### 
+### Axtmann-Fähigkeit
 Freigeschalten mit dem Abschluss des [Axtmann](https://github.com/SkylordPhil/ITG10D/wiki/Axtmann)-Upgradebaums.
 
 ### Rabengeflüster
