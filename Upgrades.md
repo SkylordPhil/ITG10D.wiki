@@ -18,3 +18,6 @@
 * Thys Segen
 * Lokis Zauber?
 
+## Funktionsweiße:
+Die erste Fähigkeit auf der Seites des Upgrade-Baums schaltet die nächsten zwei Fähigkeiten frei. <br>
+Werden die nächsten zwei Fähigkeiten vom Spieler aktiviert, wird die vierte Fähigkeit freigeschaltet. <br>
