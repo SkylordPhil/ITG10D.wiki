@@ -39,7 +39,7 @@ Rundumschlag
 
 ### Kampf-Loop:
 Linksclick wirft Axt <br>
-Cooldown: 0,25s<br>
+Cooldown: 1s<br>
 
 Rechtsclick   aktiviert Fähigkeit <br>
 Cooldown: 60s <br>
