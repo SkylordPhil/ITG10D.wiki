@@ -16,6 +16,6 @@ Verfolgen den Spieler. Laufen nicht um Hindernisse herum, sonder runtschen um di
 HP: 30 <br>
 Geschwindigkeit: <br>
 Beschreibung: <br>
-Wandelte Toten, verrottede Leber die durch eine bösartige Machte reanimiert wurden. Haßen alles lebende.<br>
+Wandelte Toten, verrottede Leber die durch eine bösartige Macht reanimiert wurden. Haßen alles lebende.<br>
 Verhalten: <br>
 Verfolgen den Spieler. Weichen Hindernissen aktiv aus.<br>
