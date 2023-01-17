@@ -7,5 +7,4 @@
 * [Entitäten](https://github.com/SkylordPhil/ITG10D/wiki/Entit%C3%A4ten)
 * [Spawn-Verhalten](https://github.com/SkylordPhil/ITG10D/wiki/Spawn-Verhalten)
 * [Karten](https://github.com/SkylordPhil/ITG10D/wiki/Karten)
-* [Hindernisse](https://github.com/SkylordPhil/ITG10D/wiki/Hindernisse)
 * [Effekte](Placeholder)
