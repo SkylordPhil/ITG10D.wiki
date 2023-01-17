@@ -13,9 +13,10 @@
 * [Eisrunen](https://github.com/SkylordPhil/ITG10D/wiki/Nilfheimer-Frost)
 
 ### Göttersegen
-* Thors Segen (Blitz)
-* Odins Segen
-* Thys Segen
+* [Thors Segen](https://github.com/SkylordPhil/ITG10D/wiki/Thors-Segen)
+* [Odins Segen](https://github.com/SkylordPhil/ITG10D/wiki/Odins-Segen)
+* Thrs Segen
+* Heimdalls Segen
 * Lokis Zauber?
 
 ## Funktionsweiße:
