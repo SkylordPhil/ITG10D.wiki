@@ -10,7 +10,7 @@ Der Spieler startet mit dieser Fähigkeit.
 ***
 
 ### Ausgekugelt
-Entfernt den Cooldown für den Basisangriff für 15 Sekunden. <br>
+Reduziert den Cooldown für den Basisangriff für 15 Sekunden, auf 0,1 Sekunde. <br>
 Freigeschalten mit dem Abschluss des [Wurfmeister](https://github.com/SkylordPhil/ITG10D/wiki/Wurfmeister)-Upgradebaums.
 
 ***
