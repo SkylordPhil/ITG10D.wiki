@@ -13,7 +13,7 @@ Verfolgen den Spieler. Laufen nicht um Hindernisse herum, sonder runtschen um di
 <p>
 
 ### Draugr
-HP: 30 <br>
+HP: 50 <br>
 Geschwindigkeit: <br>
 Beschreibung: <br>
 Wandelte Toten, verrottede Leber die durch eine bösartige Macht reanimiert wurden. Haßen alles lebende.<br>
