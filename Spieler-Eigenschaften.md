@@ -35,7 +35,7 @@
 </table>
 
 ### Grundfähigkeit: 
-Rundumschlag
+[Rundumschlag](https://github.com/SkylordPhil/ITG10D/wiki/F%C3%A4higkeiten#rundumschlag)
 
 ### Kampf-Loop:
 Linksclick wirft Axt <br>
