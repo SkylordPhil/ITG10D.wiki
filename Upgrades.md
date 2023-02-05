@@ -23,4 +23,4 @@
 Die erste Fähigkeit auf der Seites des Upgrade-Baums schaltet die nächsten zwei Fähigkeiten frei. <br>
 Werden die nächsten zwei Fähigkeiten vom Spieler aktiviert, wird die vierte Fähigkeit freigeschaltet. <br>
 <br>
-![Upgrade-Baum](https://drive.google.com/file/d/1oo2UfJxW5VSnywf6_Jy3bB_0CjbqV5cy/view)
+![Upgrade_Layout](https://user-images.githubusercontent.com/116455962/216833218-7fc52db0-1b57-45a4-8020-a38e8eb28100.png)
