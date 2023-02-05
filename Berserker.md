@@ -1,4 +1,4 @@
-> "Es brüllten die Berserker, der Kampf kam in Gang"
+> "Es brüllten die Berserker, der Kampf kam in Gang" <br>
 Thema: Schaden, Wut, Raserei <br>
 ***
 
