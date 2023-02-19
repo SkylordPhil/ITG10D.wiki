@@ -4,7 +4,7 @@
 * [Wurfgeschwindigkeit](https://github.com/SkylordPhil/ITG10D/wiki/Wurfmeister)
 * [Axtanzahl](https://github.com/SkylordPhil/ITG10D/wiki/Axtmann)
 * [XP-Sammler (Raben)](https://github.com/SkylordPhil/ITG10D/wiki/Odins-Raben)
-* Schaden
+* [Berserker](https://github.com/SkylordPhil/ITG10D/wiki/Berserker)
 
 ### Muspelheim (Feuer)
 * [Feuerrunen](https://github.com/SkylordPhil/ITG10D/wiki/Runen-von-Muspelheim)
@@ -15,8 +15,8 @@
 ### Göttersegen
 * [Thors Segen](https://github.com/SkylordPhil/ITG10D/wiki/Thors-Segen)
 * [Odins Segen](https://github.com/SkylordPhil/ITG10D/wiki/Odins-Segen)
-* Thrs Segen
-* Heimdalls Segen
+* [Tyrs Segen](https://github.com/SkylordPhil/ITG10D/wiki/Tyrs-Segen)
+* [Heimdalls Segen](https://github.com/SkylordPhil/ITG10D/wiki/Heimdalls-Segen)
 * Lokis Zauber?
 
 ## Funktionsweiße:
