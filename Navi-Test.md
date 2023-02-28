@@ -17,5 +17,7 @@
 		<td> [Entitäten](https://github.com/SkylordPhil/ITG10D/wiki/Entit%C3%A4ten) </td>
 		<td> [Spawnverhalten](https://github.com/SkylordPhil/ITG10D/wiki/Spawn-Verhalten) </td>
 		<td> [Karten](https://github.com/SkylordPhil/ITG10D/wiki/Karten) </td>
+
+<td> [LInk](https://github.com/SkylordPhil/ITG10D/wiki/%C3%9Cbersicht) </td>
 	</tr>
 </table>
