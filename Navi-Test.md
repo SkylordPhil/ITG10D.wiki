@@ -19,6 +19,7 @@
 		<td> [Karten](https://github.com/SkylordPhil/ITG10D/wiki/Karten) </td>
 	</tr>
 </table>
+<br>
 
 |:---:|:---:|
-|[Übersicht](https://github.com/SkylordPhil/ITG10D/wiki/%C3%9Cbersicht)|[Allgemeines(https://github.com/SkylordPhil/ITG10D/wiki/Allgemein)|
+|[Übersicht](https://github.com/SkylordPhil/ITG10D/wiki/%C3%9Cbersicht)|[Allgemeines](https://github.com/SkylordPhil/ITG10D/wiki/Allgemein)|
