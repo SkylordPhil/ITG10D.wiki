@@ -1,6 +1,6 @@
 <table>
         <tr>
-		<td> [Übersicht](https://github.com/SkylordPhil/ITG10D/wiki/%C3%9Cbersicht </td>
+		<td> [Übersicht](https://github.com/SkylordPhil/ITG10D/wiki/%C3%9Cbersicht) </td>
 		<td> [Allgemeines](https://github.com/SkylordPhil/ITG10D/wiki/Allgemein) </td>
 	</tr>
 	<tr>
@@ -17,7 +17,8 @@
 		<td> [Entitäten](https://github.com/SkylordPhil/ITG10D/wiki/Entit%C3%A4ten) </td>
 		<td> [Spawnverhalten](https://github.com/SkylordPhil/ITG10D/wiki/Spawn-Verhalten) </td>
 		<td> [Karten](https://github.com/SkylordPhil/ITG10D/wiki/Karten) </td>
-
-<td> [LInk](https://github.com/SkylordPhil/ITG10D/wiki/%C3%9Cbersicht) </td>
 	</tr>
 </table>
+
+|:---:|:---:|
+|[Übersicht](https://github.com/SkylordPhil/ITG10D/wiki/%C3%9Cbersicht)|[Allgemeines(https://github.com/SkylordPhil/ITG10D/wiki/Allgemein)|
