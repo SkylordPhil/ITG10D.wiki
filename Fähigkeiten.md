@@ -27,9 +27,9 @@ Freigeschalten mit dem Abschluss des [Odins Raben](https://github.com/SkylordPhi
 
 ***
 
-### Raserei
-Erhöht Geschwindigkeit um 2. Erhöht Schaden um 25%. <br>
-Erlaubt die negierung eines Schadenpunkts, wenn genutzt erhält der Spieler nach dem Ende der Fähigkeit den [Verwundet](https://github.com/SkylordPhil/ITG10D/wiki/Effekte#verwundet)-Effekt. <br>
+### Berserkerwut
+Erhöht Geschwindigkeit um 2. Erhöht Schaden um 100%. <br>
+Erlaubt die Negierung eines Schadenpunkts, wenn genutzt erhält der Spieler nach dem Ende der Fähigkeit den [Verwundet](https://github.com/SkylordPhil/ITG10D/wiki/Effekte#verwundet)-Effekt. <br>
 Die Dauer der Fähigkeit ist 30 Sekunden. <br>
 Freigeschalten mit dem Abschluss des [Berserker](https://github.com/SkylordPhil/ITG10D/wiki/Berserker)-Upgradebaums.
 
