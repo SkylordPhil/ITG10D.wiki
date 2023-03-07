@@ -2,7 +2,7 @@
 
 ### Basis
 * [Wurfgeschwindigkeit](https://github.com/SkylordPhil/ITG10D/wiki/Wurfmeister)
-* [Axtmeister](https://github.com/SkylordPhil/ITG10D/wiki/Axtmann)
+* [Axtmeister](https://github.com/SkylordPhil/ITG10D/wiki/Axtmeister)
 * [XP-Sammler (Raben)](https://github.com/SkylordPhil/ITG10D/wiki/Odins-Raben)
 * [Berserker](https://github.com/SkylordPhil/ITG10D/wiki/Berserker)
 
