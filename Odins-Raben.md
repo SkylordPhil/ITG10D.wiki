@@ -17,7 +17,7 @@ Effekt: Erhöht die Basisgeschwindigkeit des [Raben](https://github.com/SkylordP
 ***
 
 ### Allsehend <br>
-Effekt: Die Kapazität der Raben wird um 5 erhöht. XP-Orbs werden nun von Raben angezogen.
+Effekt: Die Kapazität der [Raben](https://github.com/SkylordPhil/ITG10D/wiki/Odins-Raben-(Entit%C3%A4t))wird um 5 erhöht. XP-Orbs werden nun von [Raben](https://github.com/SkylordPhil/ITG10D/wiki/Odins-Raben-(Entit%C3%A4t))angezogen.
 
 ***
 
