@@ -32,3 +32,5 @@
 <th> Pausiert das Spiel</th>
 </tr>
 </table>
+
+Tasten können nach belieben des Spielers, im Menü, um belegt werden.
