@@ -14,10 +14,9 @@
 
 ### Göttersegen
 * [Thors Segen](https://github.com/SkylordPhil/ITG10D/wiki/Thors-Segen)
-* [Odins Segen](https://github.com/SkylordPhil/ITG10D/wiki/Odins-Segen)
-* [Tyrs Segen](https://github.com/SkylordPhil/ITG10D/wiki/Tyrs-Segen)
-* [Heimdalls Segen](https://github.com/SkylordPhil/ITG10D/wiki/Heimdalls-Segen)
-* Lokis Zauber?
+* [Odins Segen](https://github.com/SkylordPhil/ITG10D/wiki/Odins-Segen) - Nicht implementiert
+* [Tyrs Segen](https://github.com/SkylordPhil/ITG10D/wiki/Tyrs-Segen) - Nicht implementiert
+* [Heimdalls Segen](https://github.com/SkylordPhil/ITG10D/wiki/Heimdalls-Segen) - Nicht implementiert
 
 ## Funktionsweiße:
 Die erste Fähigkeit auf der Seites des Upgrade-Baums schaltet die nächsten zwei Fähigkeiten frei. <br>
