@@ -1,7 +1,7 @@
 ### Normales Verhalten
 Monster spawnen innerhalb eines Kreise, in Gruppen, um den Spieler. <br>
 Die Anzahl der Monster ist abhängig von der Zeit, die seit dem Anfang der Sitzung verstrichen ist. <br>
-Wenn alle Gruppen gespawnt wurde, erhöht sich die Gamestage, diese erhöht die Schwirigkeit.
+Wenn alle Gruppen gespawnt wurde, erhöht sich die Gamestage, diese erhöht die Schwierigkeit.
 <p>
 Algorithmus: <br>
 Gruppen: 3 + ((Gamestage -1) * 3) <br>
