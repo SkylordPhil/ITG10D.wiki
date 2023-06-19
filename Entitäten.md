@@ -2,7 +2,7 @@ Linksammlung für alles was sich in der Welt unseres Spieles kreucht und fleucht
 
 ### Gegner
 * [Monster](https://github.com/SkylordPhil/ITG10D/wiki/Monster)
-* [Bossmonster](https://github.com/SkylordPhil/ITG10D/wiki/Bossmonster)
+* [Bossmonster](https://github.com/SkylordPhil/ITG10D/wiki/Bossmonster) - Nicht implementiert
 
 ### Neutrale
 * [Hindernisse](https://github.com/SkylordPhil/ITG10D/wiki/Hindernisse)
