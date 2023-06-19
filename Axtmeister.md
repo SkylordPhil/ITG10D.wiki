@@ -12,11 +12,10 @@ Effekt: Erhöht Axtanzahl um 1, Axt wird nach hinten geworfen
 ***
 
 Name: Doppelkopf <br>
-Effekt: Verdoppelt Schaden, verringert Wurfdistanz um 33%
-
+Effekt: Erhöht Schaden um 5, Erhöht Axtgeschwindigkeit um 2
 ***
 
 Name: Axtkünstler <br>
-Effekt: Senkt Wurfcooldown um 0.33s, Erhöht Projektilgeschwindigkeit um 20%, Axtanzahl +1
+Effekt: Senkt Wurfcooldown um 0.33s, Axtanzahl +1
 
 ***
