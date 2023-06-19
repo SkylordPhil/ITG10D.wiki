@@ -1,5 +1,5 @@
 ### Feuer
-Fügt dem betroffenen Monster DPS in der Höhe des Feuerschadens zu.
+Fügt dem betroffenen Monster DPS in der Höhe des Feuerschadens, für 5 Sekunden, zu.
 
 ### Frost
 Reduziert die Bewegungsgeschwindigkeit das betroffene Monster um 50%.
