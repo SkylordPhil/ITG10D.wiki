@@ -37,6 +37,6 @@ Freigeschalten mit dem Abschluss des [Berserker](https://github.com/SkylordPhil/
 
 ### Totenfrost - Nicht implementiert
 Tötet alle Monster mit dem „Eis“-Effekt, alle 50 Monster die mit diesem Effekt getötet werden wird der Spieler um einen Lebenspunkt geheilt. <br>
-Freigeschalten mit dem Abschluss des [Nilfheimer Frost](https://github.com/SkylordPhil/ITG10D/wiki/Nilfheimer-Frost)-Upgradebaums.
+Freigeschalten mit dem Abschluss des [Nilfheimer Frost](https://github.com/SkylordPhil/ITG10D/wiki/Nilfheimer-Frost)-Upgradebaums. <p>
 (Nicht implementiert Existiert in abgewandelter Form im [Eisige Rache](https://github.com/SkylordPhil/ITG10D/wiki/Nilfheimer-Frost)-Upgrade)
 ***
