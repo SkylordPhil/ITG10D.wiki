@@ -6,9 +6,9 @@ Hugin und Munin sehen aus wie zwei normale Raben, mit pechschwarzen Federn und d
 ### Daten
 * HP: /
 * Geschwindigkeit: 8
-* Kapazität: 15 XP-Orbs
+* Anfangskapazität: 5 XP-Orbs
 
 ### Verhalten
-* Bevorzugen entferntere XP-Orbs
+* Wählt sich einen zufälligen XP-Orb aus
 * Zielen nie auf das selbe XP-Orb
 * Kehrt zurück, wenn die Kapazität erreicht wurde oder keine XP-Orbs auf dem Bildschirm sind
