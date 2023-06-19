@@ -22,7 +22,7 @@
 </tr>
 <tr>
 <td> Axt-Durchschlag: </td>
-<td> o </td>
+<td> 0 </td>
 </tr>
 <tr>
 <td> Feuerschaden: </td>
