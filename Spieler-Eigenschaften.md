@@ -1,36 +1,36 @@
 ### Stats:  
 <table>
 <tr>
-<td> Hit-Points: </td>
+<td> HP: </td>
 <td> 3 </td>
 </tr>
 <tr>
-<td> Base-Damage: </td>
-<td> 10 </td>
+<td> Basis Schaden: </td>
+<td> 3 </td>
 </tr>
 <tr>
-<td> Rüstung: </td>
-<td> 0 </td>
-</tr>
-<tr>
-<td> Crit-Chance: </td>
-<td> 0% </td>
-</tr>
-<tr>
-<td> Movement-Speed: </td>
+<td> Bewegungsgeschwindigkeit: </td>
 <td> 5 </td>
 </tr>
 <tr>
-<td> Brand-Chance: </td>
-<td> 0% </td>
-</tr> 
-<tr>
-<td> Frost-Chance: </td>
-<td> 0% </td>
+<td> Angriffsgeschwindigkeit: </td>
+<td> 1 Angriff/s </td>
 </tr>
 <tr>
-<td> Ausweich-Chance: </td>
-<td> 0% </td>
+<td> Axt-Geschwindigkeit: </td>
+<td> 10 </td>
+</tr>
+<tr>
+<td> Axt-Durchschlag: </td>
+<td> o </td>
+</tr>
+<tr>
+<td> Feuerschaden: </td>
+<td> 0 </td>
+</tr>
+<tr>
+<td> Feuerschaden: </td>
+<td> 0 </td>
 </tr>
 </table>
 
