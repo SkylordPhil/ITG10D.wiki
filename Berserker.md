@@ -3,17 +3,17 @@
 Thema: Schaden, Wut, Raserei <br>
 ***
 
-Name: <br>
-Effekt: <br>
+### Wut <br>
+Effekt: Erhöht Schaden um 2, Spielergeschwindigkeit um 10%<br>
 ***
 
-Name: <br>
-Effekt: <br>
+### Lebenskraft <br>
+Effekt: Erhöht Angriffsgeschwindigkeit um 25%, HP um 1 <br>
 ***
 
-Name: <br>
-Effekt: <br>
+###  Zorn <br>
+Effekt: +1 Axt Durchschlag, +3 Schaden, +25% Wurfgeschwindigkeit <br>
 ***
 
-Name: <br>
-Effekt: <br>
+### Berserker <br>
+Effekt: +5 Schaden, +2 HP <br>
