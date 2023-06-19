@@ -1,5 +1,5 @@
 ### Feuer
-Fügt dem betroffenen Monster DPS von halben Feuerschaden zu.
+Fügt dem betroffenen Monster DPS in der Höhe des Feuerschadens zu.
 
 ### Frost
 Reduziert die Bewegungsgeschwindigkeit das betroffene Monster um 50%.
@@ -7,5 +7,5 @@ Reduziert die Bewegungsgeschwindigkeit das betroffene Monster um 50%.
 ### Eis
 Friert das Monster für 5 - 10 Sekunden ein.
 
-### Verwundet
+### Verwundet - Nicht Implementiert
 Reduziert Geschwindigkeit um 2. Erhöht Cooldown des Basisangriffs um 10%.
