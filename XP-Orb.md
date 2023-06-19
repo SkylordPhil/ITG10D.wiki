@@ -1,7 +1,7 @@
 > Weißheit, weißschimmernt in der Nacht.
 
 ### Beschreibung
-Eine einfache weiße Kugel.
+Eine einfache grüne Kugel.
 
 ### Daten
 * Hat einen XP-Wert von 10
