@@ -42,4 +42,4 @@ Linksclick wirft Axt <br>
 Cooldown: 1s<br>
 
 Rechtsclick   aktiviert Fähigkeit <br>
-Cooldown: 60s <br>
+Cooldown: 30s<br>
